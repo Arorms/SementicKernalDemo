@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/cacc/Repositories/SemanticKernalDemo/SemanticKernalDemo/SemanticKernalDemo.csproj": {}
+  },
+  "projects": {
+    "/home/cacc/Repositories/SemanticKernalDemo/SemanticKernalDemo/SemanticKernalDemo.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/cacc/Repositories/SemanticKernalDemo/SemanticKernalDemo/SemanticKernalDemo.csproj",
+        "projectName": "SemanticKernalDemo",
+        "projectPath": "/home/cacc/Repositories/SemanticKernalDemo/SemanticKernalDemo/SemanticKernalDemo.csproj",
+        "packagesPath": "/home/cacc/.nuget/packages/",
+        "outputPath": "/home/cacc/Repositories/SemanticKernalDemo/SemanticKernalDemo/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/cacc/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.SemanticKernel": {
+              "target": "Package",
+              "version": "[1.60.0, )"
+            },
+            "Microsoft.SemanticKernel.Connectors.Ollama": {
+              "target": "Package",
+              "version": "[1.60.0-alpha, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.117/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
